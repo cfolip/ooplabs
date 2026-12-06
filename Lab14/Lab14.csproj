@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Lab10/Models/Models.csproj" />
+    <Compile Include="../Lab12/MyCollection.cs" Link="Collections/MyCollection.cs" />
+    <Compile Include="../Lab13/MyNewCollection.cs" Link="Collections/MyNewCollection.cs" />
+    <Compile Include="../Lab13/CollectionHandlerEventArgs.cs" Link="Collections/CollectionHandlerEventArgs.cs" />
+  </ItemGroup>
+</Project>

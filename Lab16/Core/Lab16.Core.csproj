@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Lab10/Models/Models.csproj" />
+    <Compile Include="../../Lab12/MyCollection.cs" Link="FromLab12/MyCollection.cs" />
+    <Compile Include="../../Lab13/MyNewCollection.cs" Link="FromLab13/MyNewCollection.cs" />
+    <Compile Include="../../Lab13/CollectionHandlerEventArgs.cs" Link="FromLab13/CollectionHandlerEventArgs.cs" />
+    <Compile Include="../../Lab13/Journal.cs" Link="FromLab13/Journal.cs" />
+  </ItemGroup>
+</Project>
